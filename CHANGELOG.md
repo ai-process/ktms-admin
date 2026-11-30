@@ -6,6 +6,8 @@ Notable changes to ktms-admin. The format follows
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-11-30
+
 ### Added
 - Judge: images with names in the state and BOX questions, the box drawn over the image; KTMS's refusals of an
   image shown under it. Needs KTMS 1.8.
